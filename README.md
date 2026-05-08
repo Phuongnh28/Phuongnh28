@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi there 👋 I'm Phuong
 
-<!--
-**Phuongnh28/Phuongnh28** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🤖 AI Engineer | 🐍 Python Developer
 
-Here are some ideas to get you started:
+🎓 Bachelor of Artificial Intelligence at FPT University
+💡 Passionate about building intelligent systems, AI agents, and turning ideas into real-world automation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🔭 Currently working with:
+LLMs • LangChain • LangGraph • SQL Agents • Python • Machine Learning
+
+Currently exploring:
+Agentic AI, RAG systems, multi-agent workflows, and production-ready AI applications
+
+🤝 Connect with me:
+LinkedIn 
+
+💻 My Technical Skills
+Python • SQL • LangChain • LangGraph • Pydantic • FastAPI
+Machine Learning • Deep Learning • Computer Vision
+Power BI • Docker • Redis
+
+💪 My Quote
+
+*"The best way to predict the future is to build it."*
